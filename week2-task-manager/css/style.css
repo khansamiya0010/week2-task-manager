@@ -1,0 +1,133 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TITLE */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* BUTTONS */
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* FILTERS */
+.filters {
+    margin-bottom: 20px;
+}
+
+.filters button {
+    margin: 5px;
+    background: #6c757d;
+}
+
+.filters button:hover {
+    background: #495057;
+}
+
+/* TASK LIST */
+ul {
+    list-style: none;
+    max-width: 500px;
+    margin: auto;
+    padding: 0;
+}
+
+/* TASK ITEM */
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* LEFT SIDE (checkbox + text) */
+.task-item span {
+    flex: 1;
+    text-align: left;
+    margin-left: 10px;
+    word-break: break-word;
+}
+
+/* CHECKBOX */
+.task-item input {
+    width: 20px;
+    height: 20px;
+}
+
+/* DELETE BUTTON */
+.task-item button {
+    background: #dc3545;
+}
+
+.task-item button:hover {
+    background: #a71d2a;
+}
+
+/* COMPLETED TASK */
+.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* DRAG EFFECT */
+.dragging {
+    opacity: 0.5;
+}
+
+/* STATS */
+.stats {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* DARK MODE */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .task-item {
+    background: #1e1e1e;
+    border-color: #444;
+}
